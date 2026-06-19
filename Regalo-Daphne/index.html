@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Daphne 💜</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="stars"></div>
+<div id="hearts"></div>
+
+<!-- HOME -->
+<section id="home" class="page active float">
+  <h1>Para La Niña Más Especial 💜</h1>
+  <p>Un universo hecho solo para ti</p>
+
+  <div class="menu">
+    <div class="card" onclick="go('carta')">💌 Carta</div>
+    <div class="card" onclick="go('poemas')">🌹 Poemas</div>
+    <div class="card" onclick="go('canciones')">🎵 Canciones</div>
+    <div class="card" onclick="go('final')">🎂 Final</div>
+  </div>
+</section>
+
+<!-- CARTA -->
+<section id="carta" class="page float">
+  <h2>💌 Carta</h2>
+
+  <div class="box">
+
+  Daphne 💜<br><br>
+
+  Eres una persona que llegó a mi vida y la hizo completamente diferente.<br>
+  No sé en qué momento te volviste tan importante para mí.<br>
+  Pero ahora simplemente eres parte de mis días.<br>
+  Me gusta todo lo que eres, incluso lo que no notas de ti.<br>
+  Tu forma de ser tiene algo que me atrapa sin esfuerzo.<br>
+  No necesitas hacer nada especial para que piense en ti.<br>
+  Simplemente existes y eso ya me hace feliz.<br>
+  Eres de esas personas que dejan huella sin quererlo.<br>
+  Me gusta cómo hablas, cómo sonríes, cómo eres tú.<br>
+  A veces me quedo pensando en ti sin darme cuenta.<br>
+  Y cuando me doy cuenta, ya llevo rato sonriendo.<br>
+  Contigo todo se siente más tranquilo.<br>
+  Eres mi paz en medio del ruido.<br>
+  Mi pensamiento bonito del día.<br>
+  No sé cómo explicarlo mejor, pero me importas mucho.<br>
+  No eres solo alguien especial, eres alguien único.<br>
+  Me haces querer ser mejor sin que lo pidas.<br>
+  Me gusta la forma en la que haces que todo sea más bonito.<br>
+  Incluso los días normales contigo se sienten diferentes.<br>
+  No necesito nada más cuando estás bien.<br>
+  Me basta con saber que existes.<br>
+  Eres mi calma sin darte cuenta.<br>
+  Mi sonrisa sin razón.<br>
+  Mi pensamiento constante.<br>
+  Y aunque no siempre lo diga, te pienso mucho.<br>
+  Gracias por existir en mi vida.<br>
+  Gracias por ser tú.<br>
+  No hay nadie como tú.<br>
+  Y no quiero que haya.<br>
+  Te quiero muchísimo 💜
+
+  </div>
+
+  <button onclick="go('home')">⬅ Volver</button>
+</section>
+
+<!-- POEMAS -->
+<section id="poemas" class="page float">
+  <h2>🌹 Poemas para ti</h2>
+
+  <div class="box">
+    <h3 id="poemTitle">Eres mi sol</h3>
+    <p id="poemText"></p>
+  </div>
+
+  <div class="nav">
+    <button onclick="prevPoem()">⬅</button>
+    <button onclick="nextPoem()">➡</button>
+  </div>
+
+  <button onclick="go('home')">🏠 Volver</button>
+</section>
+
+<!-- CANCIONES -->
+<section id="canciones" class="page float">
+  <h2>🎵 Canciones que te recomiendo, mi princesa 💜</h2>
+  <p>Porque me recuerdan mucho a ti, mi amorcito. Te amo 💜</p>
+
+  <div class="box">
+    <p>💜 Lovers Rock - TV Girl</p>
+    <p>💜 I Love You So - The Walters</p>
+    <p>💜 Apocalypse - Cigarettes After Sex</p>
+    <p>💜 Those Eyes - New West</p>
+    <p>💜 Until I Found You - Stephen Sanchez</p>
+    <p>💜 Perfect - Ed Sheeran</p>
+    <p>💜 Best Part - Daniel Caesar</p>
+    <p>💜 Yellow - Coldplay</p>
+    <p>💜 All of Me - John Legend</p>
+    <p>💜 Die For You - The Weeknd</p>
+    <p>💜 Another Love - Tom Odell</p>
+    <p>💜 You Are The Reason - Calum Scott</p>
+  </div>
+
+  <button onclick="go('home')">⬅ Volver</button>
+</section>
+
+<!-- FINAL -->
+<section id="final" class="page float">
+  <h2>🎂 Final</h2>
+
+  <div class="box">
+
+  Daphne 💜<br><br>
+
+  Gracias por ser tú.<br>
+  Gracias por cada momento, incluso los pequeños.<br>
+  Eres alguien que llegó y cambió todo sin darse cuenta.<br>
+  Me haces feliz de una forma muy tranquila.<br>
+  Eres mi pensamiento bonito constante.<br>
+  Mi paz en medio del ruido.<br>
+  Mi sonrisa sin motivo.<br>
+  No hay día que no te piense.<br>
+  Eres importante para mí de verdad.<br>
+  No es pasajero.<br>
+  Es real.<br>
+  Me alegra haberte conocido.<br>
+  Y siempre serás especial para mí 💜
+
+  </div>
+
+  <button onclick="go('home')">⬅ Volver</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+<canvas id="galaxy"></canvas>
+</html>
